@@ -6,3 +6,12 @@ This project focuses on analysing SSH authentication logs using Splunk Enterpris
 The project demonstrates practical log analysis and security monitoring techniques used in SOC environments.
 
 **For testing and educational purposes only, within a controlled lab environment.**
+
+## Objectives
+
+- To analyse SSH authentication logs using Splunk Enterprise.
+- To monitor successful and failed login attempts.
+- To identify suspicious IP addresses.
+- To detect potential brute-force attack patterns.
+- To perform log searching and filtering using SPL.
+- To understand security monitoring in a SOC environment.
