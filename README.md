@@ -15,3 +15,16 @@ The project demonstrates practical log analysis and security monitoring techniqu
 - To detect potential brute-force attack patterns.
 - To perform log searching and filtering using SPL.
 - To understand security monitoring in a SOC environment.
+
+## Requirements
+
+### Hardware Requirements
+- Laptop/Desktop
+- Minimum 8 GB RAM
+- Stable internet connection
+
+### Software Requirements
+- Windows 11
+- Splunk Enterprise
+- Google Chrome
+- SSH Log Dataset (JSON format)
