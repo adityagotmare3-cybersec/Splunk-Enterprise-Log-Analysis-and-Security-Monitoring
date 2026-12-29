@@ -1,3 +1,4 @@
+
 # Splunk-Enterprise-Log-Analysis-and-Security-Monitoring
 ## Project Overview 
 
@@ -58,5 +59,8 @@ The following steps were performed to analyse SSH authentication logs using Splu
 ### Step 1: Launching Splunk Enterprise
 
 Splunk Enterprise was opened through the web browser using the localhost interface. The Search & Reporting application was accessed to begin the log analysis process.
+
+<img width="1880" height="910" alt="Screenshot 2026-12-29 174343" src="https://github.com/user-attachments/assets/7762b5df-7e46-4f0a-970b-78bc73e2ffde" />
+
 
 
