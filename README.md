@@ -94,7 +94,10 @@ SSH authentication logs were analysed to identify failed login attempts. Using S
 
 <img width="1905" height="912" alt="Screenshot 2026-12-29 181333" src="https://github.com/user-attachments/assets/39cbe426-b375-4b83-9e35-8d224d64eafb" />
 
+## Step 7: Top 10 Failed SSH Login Attempts Analysis
+SSH authentication logs were analysed to identify the top 10 source IP addresses associated with failed login attempts. Using Splunk Search Processing Language (SPL), failed authentication events were filtered and grouped by source IP address to determine which IP addresses generated the highest number of login failures. This analysis helps identify potentially suspicious sources and possible brute-force attack patterns.
 
+<img width="1903" height="856" alt="Screenshot 2026-12-29 181640" src="https://github.com/user-attachments/assets/76ba957c-4449-471d-9d86-9886b5a475c0" />
 
 
 
