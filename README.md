@@ -74,6 +74,12 @@ The SSH authentication log dataset (ssh_logs_new.json) was uploaded into Splunk 
 <img width="1830" height="905" alt="Screenshot 2026-12-29 174917" src="https://github.com/user-attachments/assets/cfd7d303-6eef-43cc-8586-5190374087f8" />
 <img width="1827" height="920" alt="Screenshot 2026-12-29 174844" src="https://github.com/user-attachments/assets/2003231d-b424-4cf1-9865-50dbacc4d7a9" />
 
+## Step 1: Identifying SSH Event Types
+SSH log events were analysed to identify and classify different types of authentication activities, including successful login attempts, failed login attempts, invalid user attempts, and connection events. This classification helps understand user authentication behaviour and identify potentially suspicious activities within the SSH logs.
+
+<img width="1902" height="908" alt="Screenshot 2026-12-29 180046" src="https://github.com/user-attachments/assets/1e016bb3-47a6-4e5f-9604-98da666e2961" />
+
+
 
 
 
