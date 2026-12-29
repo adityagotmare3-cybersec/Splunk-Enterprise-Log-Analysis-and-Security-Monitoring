@@ -27,4 +27,4 @@ The project demonstrates practical log analysis and security monitoring techniqu
 - Windows 11
 - Splunk Enterprise
 - Google Chrome
-- SSH Log Dataset (JSON format)
+- SSH Log Dataset (JSON format For testing and educational purposes only, within a controlled lab environment.)
