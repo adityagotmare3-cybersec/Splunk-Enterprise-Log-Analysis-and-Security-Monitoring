@@ -28,3 +28,14 @@ The project demonstrates practical log analysis and security monitoring techniqu
 - Splunk Enterprise
 - Google Chrome
 - SSH Log Dataset (JSON format For testing and educational purposes only, within a controlled lab environment.)
+
+## Tools Used
+
+| Tool / Component | Purpose |
+|---|---|
+| Splunk Enterprise | Log collection and analysis |
+| SPL | Searching and filtering log events |
+| SSH Authentication Logs | Source of security events |
+| JSON | Log file format |
+| Windows 11 | Operating system |
+| GitHub | Project documentation |
