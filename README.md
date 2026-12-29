@@ -99,6 +99,9 @@ SSH authentication logs were analysed to identify the top 10 source IP addresses
 
 <img width="1903" height="856" alt="Screenshot 2026-12-29 181640" src="https://github.com/user-attachments/assets/76ba957c-4449-471d-9d86-9886b5a475c0" />
 
+## Step 8: Identifying Possible Brute-Force Attack Patterns Through MFA Attempts
+SSH authentication logs were analysed to identify repeated Multi-Factor Authentication (MFA) attempts and unusual authentication patterns. Using Splunk Search Processing Language (SPL), repeated failed MFA attempts were examined to identify potentially suspicious login behaviour that could indicate a possible brute-force attack. This analysis helps understand authentication security and detect abnormal access patterns.
 
+<img width="1910" height="930" alt="Screenshot 2026-12-29 182051" src="https://github.com/user-attachments/assets/9bf01eab-c252-4eb0-9413-d5003f2012d6" />
 
 
