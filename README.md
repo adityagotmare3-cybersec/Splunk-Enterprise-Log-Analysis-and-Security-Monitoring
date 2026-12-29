@@ -104,4 +104,11 @@ SSH authentication logs were analysed to identify repeated Multi-Factor Authenti
 
 <img width="1910" height="930" alt="Screenshot 2026-12-29 182051" src="https://github.com/user-attachments/assets/9bf01eab-c252-4eb0-9413-d5003f2012d6" />
 
+## Step 8: IP Reputation Analysis Using VirusTotal and AbuseIPDB
+Suspicious IP addresses identified through Splunk Enterprise were further investigated using external threat intelligence platforms such as VirusTotal and AbuseIPDB. These tools were used to check IP reputation, malicious activity reports, and abuse confidence scores to determine whether an IP address was potentially associated with suspicious or malicious activities.
+
+This investigation helps validate suspicious IP addresses and supports threat intelligence-based security analysis.
+
+<img width="1682" height="912" alt="Screenshot 2026-12-29 182940" src="https://github.com/user-attachments/assets/6c045845-8c2f-4fda-a8de-45d1938d0a00" />
+<img width="1912" height="906" alt="Screenshot 2026-12-29 182644" src="https://github.com/user-attachments/assets/fdfb5117-4cc8-4c62-a6b5-45480042faee" />
 
