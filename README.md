@@ -79,6 +79,12 @@ SSH log events were analysed to identify and classify different types of authent
 
 <img width="1902" height="908" alt="Screenshot 2026-12-29 180046" src="https://github.com/user-attachments/assets/1e016bb3-47a6-4e5f-9604-98da666e2961" />
 
+## Step 2: Successful Login Attempts Analysis
+SSH authentication logs were analysed to identify successful login attempts. Using Splunk Search Processing Language (SPL), successful authentication events were filtered to examine legitimate user access activities, including source IP addresses and login details. This analysis helps monitor authorized access and understand SSH authentication behaviour.
+
+<img width="1911" height="906" alt="Screenshot 2026-12-29 180423" src="https://github.com/user-attachments/assets/a9b4f5d9-83ee-44b7-abd1-7dc91acef71c" />
+
+
 
 
 
