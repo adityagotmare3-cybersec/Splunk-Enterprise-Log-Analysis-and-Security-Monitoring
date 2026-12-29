@@ -104,7 +104,7 @@ SSH authentication logs were analysed to identify repeated Multi-Factor Authenti
 
 <img width="1910" height="930" alt="Screenshot 2026-12-29 182051" src="https://github.com/user-attachments/assets/9bf01eab-c252-4eb0-9413-d5003f2012d6" />
 
-## Step 8: IP Reputation Analysis Using VirusTotal and AbuseIPDB
+## Step 9: IP Reputation Analysis Using VirusTotal and AbuseIPDB
 Suspicious IP addresses identified through Splunk Enterprise were further investigated using external threat intelligence platforms such as VirusTotal and AbuseIPDB. These tools were used to check IP reputation, malicious activity reports, and abuse confidence scores to determine whether an IP address was potentially associated with suspicious or malicious activities.
 
 This investigation helps validate suspicious IP addresses and supports threat intelligence-based security analysis.
@@ -112,7 +112,53 @@ This investigation helps validate suspicious IP addresses and supports threat in
 <img width="1682" height="912" alt="Screenshot 2026-12-29 182940" src="https://github.com/user-attachments/assets/6c045845-8c2f-4fda-a8de-45d1938d0a00" />
 <img width="1912" height="906" alt="Screenshot 2026-12-29 182644" src="https://github.com/user-attachments/assets/fdfb5117-4cc8-4c62-a6b5-45480042faee" />
 
-## Step 9: Identifying Targeted Usernames
+## Step 10: Identifying Targeted Usernames
 SSH authentication logs were analysed to identify usernames targeted during repeated login attempts. Using Splunk Search Processing Language (SPL), failed authentication events were grouped by username to determine which accounts received the highest number of unsuccessful login attempts. This analysis helps identify potentially targeted accounts and suspicious authentication behaviour.
 
 <img width="1905" height="916" alt="Screenshot 2026-12-29 183327" src="https://github.com/user-attachments/assets/14f13b18-9fb3-4a34-b3ae-2770ea14a352" />
+
+## Step 11: Identifying SSH Connections Without Authentication
+SSH logs were analysed to identify connection attempts where no successful authentication event was recorded. Using Splunk Search Processing Language (SPL), connection-related events were examined to identify sessions that were closed, disconnected, or terminated before authentication was completed. This analysis helps monitor incomplete connection attempts and understand unusual SSH connection behaviour.
+
+<img width="1897" height="915" alt="Screenshot 2026-12-29 183958" src="https://github.com/user-attachments/assets/810e36d5-99a9-4ecf-9b3d-8cb2e7239581" />
+
+## Summary of Analysis
+
+The SSH authentication logs were analysed using Splunk Enterprise to investigate login activities and identify potentially suspicious behaviour.
+
+The analysis covered:
+- SSH event identification and classification.
+- Successful login attempts.
+- Failed login attempts.
+- Login timestamps.
+- Top 10 failed login attempts.
+- MFA attempts and possible brute-force patterns.
+- Suspicious and normal IP address investigation.
+- IP reputation checks using VirusTotal and AbuseIPDB.
+- Targeted username identification.
+- SSH connections without successful authentication.
+
+## Key Findings
+
+- Identified successful and failed SSH authentication events.
+- Analysed login timestamps and source IP addresses.
+- Identified IP addresses with repeated login failures.
+- Investigated potentially suspicious IP addresses using threat intelligence platforms.
+- Identified usernames targeted by repeated login attempts.
+- Examined SSH connections without successful authentication.
+
+## Conclusion
+
+This project provided practical experience in SSH log analysis and security monitoring using Splunk Enterprise. Various authentication events were investigated using SPL queries to identify suspicious login patterns and potential security threats.
+
+External threat intelligence platforms such as VirusTotal and AbuseIPDB were also used to investigate IP reputation.
+
+Overall, this project helped develop practical knowledge of SIEM operations, log analysis, threat detection, and SOC L1 investigation techniques.
+
+## Disclaimer
+
+This project was conducted strictly for educational and learning purposes within a controlled lab environment.
+
+No unauthorized access was attempted, no real systems were targeted, and no IP addresses were harmed during this project.
+
+Regards, Aditya Gotmare Cyber Security Student 
