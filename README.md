@@ -39,3 +39,24 @@ The project demonstrates practical log analysis and security monitoring techniqu
 | JSON | Log file format |
 | Windows 11 | Operating system |
 | GitHub | Project documentation |
+
+## Lab Environment
+
+- Operating System: Windows 11
+- SIEM Tool: Splunk Enterprise
+- Log Source: SSH Authentication Logs
+- Dataset Format: JSON
+- Analysis Environment: Localhost
+- Browser: Google Chrome
+
+**Note:** All testing and analysis were performed within a controlled lab environment.
+
+## Practical Implementation
+
+The following steps were performed to analyse SSH authentication logs using Splunk Enterprise.
+
+### Step 1: Launching Splunk Enterprise
+
+Splunk Enterprise was opened through the web browser using the localhost interface. The Search & Reporting application was accessed to begin the log analysis process.
+
+
