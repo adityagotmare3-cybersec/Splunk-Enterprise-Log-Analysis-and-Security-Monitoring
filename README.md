@@ -74,21 +74,25 @@ The SSH authentication log dataset (ssh_logs_new.json) was uploaded into Splunk 
 <img width="1830" height="905" alt="Screenshot 2026-12-29 174917" src="https://github.com/user-attachments/assets/cfd7d303-6eef-43cc-8586-5190374087f8" />
 <img width="1827" height="920" alt="Screenshot 2026-12-29 174844" src="https://github.com/user-attachments/assets/2003231d-b424-4cf1-9865-50dbacc4d7a9" />
 
-## Step 1: Identifying SSH Event Types
+## Step 3: Identifying SSH Event Types
 SSH log events were analysed to identify and classify different types of authentication activities, including successful login attempts, failed login attempts, invalid user attempts, and connection events. This classification helps understand user authentication behaviour and identify potentially suspicious activities within the SSH logs.
 
 <img width="1902" height="908" alt="Screenshot 2026-12-29 180046" src="https://github.com/user-attachments/assets/1e016bb3-47a6-4e5f-9604-98da666e2961" />
 
-## Step 2: Successful Login Attempts Analysis
+## Step 4: Successful Login Attempts Analysis
 SSH authentication logs were analysed to identify successful login attempts. Using Splunk Search Processing Language (SPL), successful authentication events were filtered to examine legitimate user access activities, including source IP addresses and login details. This analysis helps monitor authorized access and understand SSH authentication behaviour.
 
 <img width="1911" height="906" alt="Screenshot 2026-12-29 180423" src="https://github.com/user-attachments/assets/a9b4f5d9-83ee-44b7-abd1-7dc91acef71c" />
 
-## Step 3: Identifying the Time of Successful SSH Login Attempts
+## Step 5: Identifying the Time of Successful SSH Login Attempts
 SSH authentication logs were analysed to determine the exact timestamps of successful login attempts. Using Splunk Search Processing Language (SPL), successful SSH login events were filtered and their timestamps were examined to understand when users accessed the system. This helps monitor login activity and establish a timeline of authentication events.
 
 <img width="1910" height="912" alt="Screenshot 2026-12-29 180933" src="https://github.com/user-attachments/assets/58e6aef6-6283-4d52-b8da-be137a84ec32" />
 
+## Step 6: Failed SSH Login Attempts Analysis
+SSH authentication logs were analysed to identify failed login attempts. Using Splunk Search Processing Language (SPL), unsuccessful authentication events were filtered to examine login failures, usernames, and source IP addresses. This analysis helps identify repeated login failures and potentially suspicious authentication activities.
+
+<img width="1905" height="912" alt="Screenshot 2026-12-29 181333" src="https://github.com/user-attachments/assets/39cbe426-b375-4b83-9e35-8d224d64eafb" />
 
 
 
