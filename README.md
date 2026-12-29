@@ -84,6 +84,10 @@ SSH authentication logs were analysed to identify successful login attempts. Usi
 
 <img width="1911" height="906" alt="Screenshot 2026-12-29 180423" src="https://github.com/user-attachments/assets/a9b4f5d9-83ee-44b7-abd1-7dc91acef71c" />
 
+## Step 3: Identifying the Time of Successful SSH Login Attempts
+SSH authentication logs were analysed to determine the exact timestamps of successful login attempts. Using Splunk Search Processing Language (SPL), successful SSH login events were filtered and their timestamps were examined to understand when users accessed the system. This helps monitor login activity and establish a timeline of authentication events.
+
+<img width="1910" height="912" alt="Screenshot 2026-12-29 180933" src="https://github.com/user-attachments/assets/58e6aef6-6283-4d52-b8da-be137a84ec32" />
 
 
 
