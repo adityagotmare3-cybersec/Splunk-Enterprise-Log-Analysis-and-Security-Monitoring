@@ -56,11 +56,26 @@ The project demonstrates practical log analysis and security monitoring techniqu
 
 The following steps were performed to analyse SSH authentication logs using Splunk Enterprise.
 
-### Step 1: Launching Splunk Enterprise
+## Step 1: Launching Splunk Enterprise
 
 Splunk Enterprise was opened through the web browser using the localhost interface. The Search & Reporting application was accessed to begin the log analysis process.
 
 <img width="1880" height="910" alt="Screenshot 2026-12-29 174343" src="https://github.com/user-attachments/assets/7762b5df-7e46-4f0a-970b-78bc73e2ffde" />
+
+## Step 2: Uploading SSH Log Dataset
+
+The SSH authentication log dataset (ssh_logs_new.json) was uploaded into Splunk Enterprise using the Add Data feature. This dataset was used as the source for analysing SSH login activities and security events.
+1. Go to **Settings Icon**
+2. Click on **Add Data**
+3. Upload log file and click on **Submit**
+4. After this click on **Review**
+5. And click on **start searching** icon
+
+<img width="1830" height="905" alt="Screenshot 2026-12-29 174917" src="https://github.com/user-attachments/assets/cfd7d303-6eef-43cc-8586-5190374087f8" />
+<img width="1827" height="920" alt="Screenshot 2026-12-29 174844" src="https://github.com/user-attachments/assets/2003231d-b424-4cf1-9865-50dbacc4d7a9" />
+
+
+
 
 
 
