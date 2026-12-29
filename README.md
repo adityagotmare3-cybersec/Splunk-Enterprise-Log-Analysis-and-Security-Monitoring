@@ -112,3 +112,7 @@ This investigation helps validate suspicious IP addresses and supports threat in
 <img width="1682" height="912" alt="Screenshot 2026-12-29 182940" src="https://github.com/user-attachments/assets/6c045845-8c2f-4fda-a8de-45d1938d0a00" />
 <img width="1912" height="906" alt="Screenshot 2026-12-29 182644" src="https://github.com/user-attachments/assets/fdfb5117-4cc8-4c62-a6b5-45480042faee" />
 
+## Step 9: Identifying Targeted Usernames
+SSH authentication logs were analysed to identify usernames targeted during repeated login attempts. Using Splunk Search Processing Language (SPL), failed authentication events were grouped by username to determine which accounts received the highest number of unsuccessful login attempts. This analysis helps identify potentially targeted accounts and suspicious authentication behaviour.
+
+<img width="1905" height="916" alt="Screenshot 2026-12-29 183327" src="https://github.com/user-attachments/assets/14f13b18-9fb3-4a34-b3ae-2770ea14a352" />
